@@ -3,40 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>デザイン室フル稼働 ROI試算 — TheNewGate Inc.</title>
+<title>デザイン室フル稼働 ROI試算 v2 — TheNewGate Inc.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
   :root {
-    /* Base colors - Apple style */
     --bg: #FFFFFF;
     --bg-soft: #F5F5F7;
     --bg-card: #FFFFFF;
     --border: #E5E5E7;
     --border-soft: #F0F0F2;
 
-    /* Text colors */
     --text-primary: #1D1D1F;
     --text-secondary: #515154;
     --text-tertiary: #86868B;
     --text-quaternary: #C7C7CC;
 
-    /* Accent gradients */
     --grad-primary: linear-gradient(135deg, #5E5CE6 0%, #BF5AF2 100%);
     --grad-warm: linear-gradient(135deg, #FF5E62 0%, #FF9966 100%);
     --grad-cool: linear-gradient(135deg, #007AFF 0%, #5E5CE6 100%);
     --grad-mint: linear-gradient(135deg, #30D158 0%, #00C7BE 100%);
     --grad-dark: linear-gradient(135deg, #1D1D1F 0%, #2C2C2E 100%);
 
-    /* Accent solid */
     --accent: #007AFF;
     --accent-2: #5E5CE6;
     --accent-3: #BF5AF2;
     --accent-warm: #FF5E62;
     --accent-success: #30D158;
 
-    /* Shadows */
     --shadow-xs: 0 1px 2px rgba(0,0,0,0.03);
     --shadow-sm: 0 4px 16px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);
     --shadow-md: 0 8px 32px rgba(0,0,0,0.06), 0 2px 8px rgba(0,0,0,0.04);
@@ -45,7 +40,6 @@
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 
   body {
@@ -60,7 +54,6 @@
     letter-spacing: -0.005em;
   }
 
-  /* ========== Background atmosphere ========== */
   body::before {
     content: '';
     position: fixed;
@@ -80,10 +73,7 @@
     z-index: 1;
   }
 
-  /* ========== Header ========== */
-  .doc-header {
-    margin-bottom: 56px;
-  }
+  .doc-header { margin-bottom: 56px; }
 
   .doc-title {
     font-family: 'Inter', 'Noto Sans JP', sans-serif;
@@ -116,7 +106,7 @@
   .doc-scope {
     display: block;
     padding: 14px 20px;
-    margin-bottom: 32px;
+    margin-bottom: 12px;
     background: linear-gradient(135deg, #F8F7FF 0%, #FFF5F8 100%);
     border: 1px solid rgba(94, 92, 230, 0.15);
     border-radius: 14px;
@@ -146,6 +136,18 @@
     font-weight: 700;
   }
 
+  .doc-revision {
+    display: inline-block;
+    margin-bottom: 32px;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--accent-2);
+    background: rgba(94, 92, 230, 0.08);
+    border-radius: 100px;
+  }
+
   .doc-meta .dot {
     width: 4px;
     height: 4px;
@@ -154,10 +156,7 @@
     display: inline-block;
   }
 
-  /* ========== Hero KPI ========== */
-  .kpi-section {
-    margin-bottom: 72px;
-  }
+  .kpi-section { margin-bottom: 72px; }
 
   .kpi-row {
     display: grid;
@@ -224,9 +223,7 @@
     gap: 8px;
   }
 
-  .kpi-card.dark .kpi-label {
-    color: rgba(255,255,255,0.6);
-  }
+  .kpi-card.dark .kpi-label { color: rgba(255,255,255,0.6); }
 
   .kpi-label .badge {
     display: inline-block;
@@ -258,9 +255,7 @@
     background-clip: text;
   }
 
-  .kpi-card.dark .kpi-value {
-    color: white;
-  }
+  .kpi-card.dark .kpi-value { color: white; }
 
   .kpi-value .unit {
     font-size: 22px;
@@ -269,9 +264,7 @@
     letter-spacing: -0.01em;
   }
 
-  .kpi-card.dark .kpi-value .unit {
-    color: rgba(255,255,255,0.6);
-  }
+  .kpi-card.dark .kpi-value .unit { color: rgba(255,255,255,0.6); }
 
   .kpi-card.roi .kpi-value .unit {
     -webkit-text-fill-color: var(--text-tertiary);
@@ -301,14 +294,8 @@
     font-weight: 500;
   }
 
-  /* ========== Section ========== */
-  .section {
-    margin-bottom: 72px;
-  }
-
-  .section-head {
-    margin-bottom: 36px;
-  }
+  .section { margin-bottom: 72px; }
+  .section-head { margin-bottom: 36px; }
 
   .section-eyebrow {
     font-size: 12px;
@@ -339,7 +326,6 @@
     background-clip: text;
   }
 
-  /* ========== Role cards ========== */
   .roles {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -431,7 +417,6 @@
     font-weight: 700;
   }
 
-  /* ========== Breakdown items ========== */
   .breakdown {
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -536,22 +521,11 @@
     background: rgba(199, 199, 204, 0.2);
     color: var(--text-tertiary);
   }
+  .note-tag.outside::before { display: none; }
 
-  .note-tag.outside::before {
-    display: none;
-  }
-
-  .breakdown-body {
-    padding: 24px 32px 28px;
-  }
-
-  .calc-group {
-    margin-bottom: 22px;
-  }
-
-  .calc-group:last-child {
-    margin-bottom: 0;
-  }
+  .breakdown-body { padding: 24px 32px 28px; }
+  .calc-group { margin-bottom: 22px; }
+  .calc-group:last-child { margin-bottom: 0; }
 
   .calc-group h4 {
     font-size: 12px;
@@ -583,13 +557,8 @@
     font-size: 13px;
   }
 
-  .calc-table tr {
-    border-bottom: 1px solid var(--border-soft);
-  }
-
-  .calc-table tr:last-child {
-    border-bottom: none;
-  }
+  .calc-table tr { border-bottom: 1px solid var(--border-soft); }
+  .calc-table tr:last-child { border-bottom: none; }
 
   .calc-table td {
     padding: 9px 0;
@@ -646,7 +615,6 @@
     letter-spacing: -0.02em;
   }
 
-  /* ========== Total Block ========== */
   .total-block {
     margin-top: 36px;
     background: var(--grad-dark);
@@ -680,10 +648,7 @@
     pointer-events: none;
   }
 
-  .total-inner {
-    position: relative;
-    z-index: 1;
-  }
+  .total-inner { position: relative; z-index: 1; }
 
   .total-label-head {
     font-size: 12px;
@@ -703,9 +668,7 @@
     border-bottom: 1px solid rgba(255,255,255,0.1);
   }
 
-  .total-row:last-of-type {
-    border-bottom: none;
-  }
+  .total-row:last-of-type { border-bottom: none; }
 
   .total-row.grand {
     padding: 22px 0 18px;
@@ -813,17 +776,16 @@
     -webkit-text-fill-color: rgba(167, 139, 250, 0.6);
   }
 
-  /* ========== Intangibles ========== */
   .intangibles {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
   }
 
   .intangible {
     background: var(--bg-soft);
     border-radius: 20px;
-    padding: 28px 32px;
+    padding: 28px 28px;
     position: relative;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     border: 1px solid transparent;
@@ -850,7 +812,7 @@
   }
 
   .intangible h3 {
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 700;
     color: var(--text-primary);
     margin-bottom: 14px;
@@ -858,12 +820,10 @@
     line-height: 1.35;
   }
 
-  .intangible ul {
-    list-style: none;
-  }
+  .intangible ul { list-style: none; }
 
   .intangible li {
-    font-size: 14px;
+    font-size: 13px;
     color: var(--text-secondary);
     line-height: 1.7;
     padding-left: 20px;
@@ -872,9 +832,7 @@
     font-weight: 400;
   }
 
-  .intangible li:last-child {
-    margin-bottom: 0;
-  }
+  .intangible li:last-child { margin-bottom: 0; }
 
   .intangible li::before {
     content: '';
@@ -888,7 +846,6 @@
     opacity: 0.5;
   }
 
-  /* ========== Footer ========== */
   .doc-footer {
     margin-top: 56px;
     padding-top: 28px;
@@ -900,7 +857,6 @@
     font-weight: 500;
   }
 
-  /* ========== Responsive ========== */
   @media (max-width: 960px) {
     .roles { grid-template-columns: 1fr; }
     .intangibles { grid-template-columns: 1fr; }
@@ -936,7 +892,6 @@
     .intangible { padding: 28px 24px; border-radius: 20px; }
   }
 
-  /* Animations */
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(16px); }
     to { opacity: 1; transform: translateY(0); }
@@ -972,6 +927,7 @@
       デザイン室 <span class="gradient-text">ROI 試算</span>
     </h1>
     <p class="doc-scope">※本試算は<strong>三角さんフル稼働化による「増分貢献」のみ</strong>を算出した数値です。</p>
+    <span class="doc-revision">Rev.2 — 業界中央値ベースで再算定</span>
     <div class="doc-meta">
       <span>株式会社 TheNewGate</span>
       <span class="dot"></span>
@@ -984,26 +940,26 @@
     <div class="kpi-row">
       <div class="kpi-card dark">
         <div class="kpi-label">年間貢献額 (試算合計)</div>
-        <div class="kpi-value">3,250<span class="unit">万円</span></div>
-        <div class="kpi-foot">5つの内訳すべてを保守的に試算した合計値</div>
+        <div class="kpi-value">3,902<span class="unit">万円</span></div>
+        <div class="kpi-foot">4つの内訳すべてを業界中央値・実態ベースで保守的に試算した合計値</div>
       </div>
       <div class="kpi-card roi">
         <div class="kpi-label">
           ROI 投資回収倍率
-          <span class="badge">保守的試算</span>
+          <span class="badge">業界中央値ベース</span>
         </div>
-        <div class="kpi-value">18.1<span class="unit">倍</span></div>
-        <div class="kpi-foot">業界の中央値〜最低ラインで算出。実態はこれより上振れる可能性が高い。</div>
+        <div class="kpi-value">23.8<span class="unit">倍</span></div>
+        <div class="kpi-foot">業界中央値で組み直し、人件費を社保込み実コストで精緻化。実態はこれより上振れる可能性あり。</div>
       </div>
     </div>
-    <p class="kpi-note">全項目を業界の中央値〜保守的な値で算出した試算結果</p>
+    <p class="kpi-note">全項目を業界中央値〜実態ベースで再算定 / 計算式と数値の整合性を担保</p>
   </section>
 
   <!-- ========== Section 1: Role ========== -->
   <section class="section">
     <div class="section-head">
       <div class="section-eyebrow">— 01  The Role</div>
-      <h2 class="section-title">デザイン室が<br>4月以降に担う<span class="em">役割</span>。</h2>
+      <h2 class="section-title">デザイン室が<br>2027年4月以降に担う<span class="em">役割</span>。</h2>
     </div>
     <div class="roles">
       <div class="role">
@@ -1017,7 +973,7 @@
         <div class="role-num">02</div>
         <div class="role-body">
           <h3>デザインシステムで<br>全社を統制</h3>
-          <p>ベース構築フェーズを経て、三角さん復帰後(2026年4月〜)が運用者として浸透を担当する。</p>
+          <p>ベース構築フェーズを経て、三角さん復帰後(2027年4月〜)が運用者として浸透を担当する。</p>
         </div>
       </div>
       <div class="role">
@@ -1040,7 +996,7 @@
       <h2 class="section-title">年間貢献額の<span class="em">内訳</span>。</h2>
     </div>
 
-    <!-- Breakdown 1 -->
+    <!-- Breakdown 01: 採用関連デザイン貢献 -->
     <div class="breakdown">
       <div class="breakdown-head">
         <div class="breakdown-titlewrap">
@@ -1050,13 +1006,13 @@
             <span class="note-tag conservative">CONSERVATIVE</span>
           </div>
         </div>
-        <div class="breakdown-value"><div class="v">280</div><span class="u">万円 / 年</span></div>
+        <div class="breakdown-value"><div class="v">1,377</div><span class="u">万円 / 年</span></div>
       </div>
       <div class="breakdown-body">
         <div class="calc-group">
           <h4 class="now">現状実績 — 社内報vol.18</h4>
           <table class="calc-table">
-            <tr><td>内定承諾者数(2025実績)</td><td><span class="num">684名</span>(KPI達成 118%)</td></tr>
+            <tr><td>内定承諾者数(2025実績)</td><td><span class="num">684名</span>(KPI達成 102%)</td></tr>
             <tr><td>エントリー数(2025実績)</td><td><span class="num">14,144名</span>(KPI達成 118%)</td></tr>
             <tr><td>インスタ経由入社率</td><td><span class="num">12〜16%</span>(広報担当時代の実績)</td></tr>
           </table>
@@ -1076,24 +1032,27 @@
           <table class="calc-table">
             <tr><td>2026年度目標</td><td>内定承諾者数 <span class="num">735名 (+51名)</span>、辞退率 -10% 改善</td></tr>
             <tr><td>デザイン参画寄与率</td><td><span class="num">10%</span>(保守的設定)</td></tr>
+            <tr><td>派遣社員1人 年間売上</td><td><span class="num">540万円/人年</span>(月45万 × 12ヶ月)</td></tr>
+            <tr><td>初年度稼働月数係数</td><td><span class="num">6/12</span>(研修+配属立ち上げで実効半年相当)</td></tr>
           </table>
           <div class="formula-row">
-            51名 <span class="arrow">×</span> 10% <span class="arrow">×</span> 540万円 <span class="arrow">=</span> <span class="result">280万円/年</span>
+            51名 <span class="arrow">×</span> 10% <span class="arrow">×</span> 540万円 <span class="arrow">×</span> 6/12 <span class="arrow">=</span> <span class="result">1,377万円/年</span>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Breakdown 2 -->
+    <!-- Breakdown 02: WP整備による派遣先企業獲得 -->
     <div class="breakdown">
       <div class="breakdown-head">
         <div class="breakdown-titlewrap">
           <span class="breakdown-num">Breakdown 02</span>
           <div class="breakdown-title-row">
             <span class="breakdown-title">WP整備による派遣先企業獲得</span>
+            <span class="note-tag conservative">CONSERVATIVE</span>
           </div>
         </div>
-        <div class="breakdown-value"><div class="v">1,650</div><span class="u">万円 / 年</span></div>
+        <div class="breakdown-value"><div class="v">1,555</div><span class="u">万円 / 年</span></div>
       </div>
       <div class="breakdown-body">
         <div class="calc-group">
@@ -1104,66 +1063,33 @@
           </table>
         </div>
         <div class="calc-group">
-          <h4 class="calc">計算前提 — BtoB派遣業界目安</h4>
+          <h4 class="calc">計算前提 — BtoB業界中央値</h4>
           <table class="calc-table">
-            <tr><td>WP1本あたり月間リード獲得</td><td><span class="num">50件</span>(中央値)</td></tr>
-            <tr><td>リード → 商談化率</td><td><span class="num">11%</span>(中央値)</td></tr>
-            <tr><td>商談 → 受注率</td><td><span class="num">20%</span>(中央値)</td></tr>
-            <tr><td>デザイン品質寄与率</td><td><span class="num">25%</span></td></tr>
-            <tr><td>配信タイムラグ実効率</td><td><span class="num">50%</span>(初年度)</td></tr>
-            <tr><td>派遣先1社年間取引額</td><td><span class="num">2,000万円</span></td></tr>
+            <tr><td>WP1本あたり月間リード獲得</td><td><span class="num">20件</span>(BtoB中央値の下限・初年度SEO未成熟想定)</td></tr>
+            <tr><td>リード → 商談化率</td><td><span class="num">10%</span>(BtoB業界中央値)</td></tr>
+            <tr><td>商談 → 受注率</td><td><span class="num">18%</span>(BtoB派遣業界中央値・やや保守)</td></tr>
+            <tr><td>デザイン品質寄与率</td><td><span class="num">12%</span>(WPデザインのCVR寄与は業界一般5-15%)</td></tr>
+            <tr><td>初年度効果カーブ</td><td><span class="num">6ヶ月相当</span>(配信タイミング分散による立ち上げ期間)</td></tr>
+            <tr><td>新規派遣先1社年間取引額</td><td><span class="num">1,200万円</span>(新規初年度=2名配置想定 / 既存平均2,000万より保守)</td></tr>
           </table>
           <div class="formula-row">
-            5件 <span class="arrow">×</span> 50件 <span class="arrow">×</span> 11% <span class="arrow">×</span> 20% <span class="arrow">×</span> 25% <span class="arrow">×</span> 50% <span class="arrow">×</span> 12ヶ月 <span class="arrow">×</span> 2,000万円<br>
-            <span class="arrow">=</span> <span class="result">1,650万円/年</span>
+            5本 <span class="arrow">×</span> 20件 <span class="arrow">×</span> 10% <span class="arrow">×</span> 18% <span class="arrow">×</span> 12% <span class="arrow">×</span> 6ヶ月 <span class="arrow">×</span> 1,200万円<br>
+            <span class="arrow">=</span> <span class="result">1,555万円/年</span>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Breakdown 3 -->
+    <!-- Breakdown 03: 工数巻き取りによる本業時間解放 -->
     <div class="breakdown">
       <div class="breakdown-head">
         <div class="breakdown-titlewrap">
           <span class="breakdown-num">Breakdown 03</span>
           <div class="breakdown-title-row">
-            <span class="breakdown-title">レクチャー資料整備による離職率改善</span>
-            <span class="note-tag conservative">CONSERVATIVE</span>
-          </div>
-        </div>
-        <div class="breakdown-value"><div class="v">540</div><span class="u">万円 / 年</span></div>
-      </div>
-      <div class="breakdown-body">
-        <div class="calc-group">
-          <h4 class="now">現状の機会損失</h4>
-          <table class="calc-table">
-            <tr><td>離職者1名あたりの損失</td><td>年間 <span class="num">約540万円</span>の売上消失</td></tr>
-            <tr><td>社内報2026公式KPI</td><td>リタイア率 <span class="num">18名</span>(-8% 改善)目標</td></tr>
-            <tr><td>WP在庫(レクチャー系)</td><td>多数あり、未整備で放置中</td></tr>
-          </table>
-        </div>
-        <div class="calc-group">
-          <h4 class="formula">計算ロジック</h4>
-          <table class="calc-table">
-            <tr><td>非常に保守的な試算</td><td>「<span class="num">1名でも離職を防げれば</span>」540万円</td></tr>
-          </table>
-          <div class="formula-row">
-            1名 <span class="arrow">×</span> 540万円 <span class="arrow">=</span> <span class="result">540万円/年</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Breakdown 4 -->
-    <div class="breakdown">
-      <div class="breakdown-head">
-        <div class="breakdown-titlewrap">
-          <span class="breakdown-num">Breakdown 04</span>
-          <div class="breakdown-title-row">
             <span class="breakdown-title">工数巻き取りによる本業時間解放</span>
           </div>
         </div>
-        <div class="breakdown-value"><div class="v">450</div><span class="u">万円 / 年</span></div>
+        <div class="breakdown-value"><div class="v">375</div><span class="u">万円 / 年</span></div>
       </div>
       <div class="breakdown-body">
         <div class="calc-group">
@@ -1177,45 +1103,46 @@
           <h4 class="calc">計算前提</h4>
           <table class="calc-table">
             <tr><td>対象事業部数</td><td><span class="num">5部門</span>(ICT本部 / GC / CyTech / CM本部 / ITS)</td></tr>
-            <tr><td>事業部あたりの作業者</td><td><span class="num">5名</span>(中央値)</td></tr>
-            <tr><td>なんちゃってデザイン時間</td><td><span class="num">月7.5時間/人</span>(業界中央値)</td></tr>
-            <tr><td>作業者時給換算</td><td><span class="num">2,000円</span>(年収400万円 ÷ 年間2,000時間)</td></tr>
+            <tr><td>事業部あたり営業職</td><td><span class="num">5名</span>(中央値で仮置き)</td></tr>
+            <tr><td>なんちゃってデザイン時間</td><td><span class="num">月5時間/人</span>(業界中央値の下限)</td></tr>
+            <tr><td>営業職時給換算</td><td><span class="num">2,500円</span>(年収500万円 ÷ 年間2,000時間 / 中堅含む)</td></tr>
           </table>
           <div class="formula-row">
-            5事業部 <span class="arrow">×</span> 5名 <span class="arrow">×</span> 7.5h <span class="arrow">×</span> 12ヶ月 <span class="arrow">×</span> 2,000円 <span class="arrow">=</span> <span class="result">450万円/年</span>
+            5事業部 <span class="arrow">×</span> 5名 <span class="arrow">×</span> 5h <span class="arrow">×</span> 12ヶ月 <span class="arrow">×</span> 2,500円 <span class="arrow">=</span> <span class="result">375万円/年</span>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Breakdown 5 -->
+    <!-- Breakdown 04: 社内プロダクトUI改善 -->
     <div class="breakdown">
       <div class="breakdown-head">
         <div class="breakdown-titlewrap">
-          <span class="breakdown-num">Breakdown 05</span>
+          <span class="breakdown-num">Breakdown 04</span>
           <div class="breakdown-title-row">
             <span class="breakdown-title">社内プロダクトUI改善</span>
             <span class="note-tag conservative">CONSERVATIVE</span>
           </div>
         </div>
-        <div class="breakdown-value"><div class="v">330</div><span class="u">万円 / 年</span></div>
+        <div class="breakdown-value"><div class="v">595</div><span class="u">万円 / 年</span></div>
       </div>
       <div class="breakdown-body">
         <div class="calc-group">
           <h4 class="now">対象プロダクト</h4>
           <table class="calc-table">
-            <tr><td>CyTech</td><td>2026目標 <span class="num">2億円</span>(toB SaaS成長期)</td></tr>
-            <tr><td>Makevi</td><td>2025実績 <span class="num">1.3億円</span>(海外展開予定)</td></tr>
+            <tr><td>CyTech</td><td>2026目標 <span class="num">2億円</span>(商談獲得13倍計画 → UI寄与高い局面)</td></tr>
+            <tr><td>Makevi</td><td>2025実績 <span class="num">1.3億円</span>(改善余地大・海外展開予定)</td></tr>
             <tr><td>OfficeX</td><td>10月リリース予定 → 初年度試算は除外</td></tr>
           </table>
         </div>
         <div class="calc-group">
-          <h4 class="calc">計算前提</h4>
+          <h4 class="calc">計算前提 — 業界中央値</h4>
           <table class="calc-table">
-            <tr><td>UI改善売上寄与率</td><td><span class="num">1%</span>(業界一般値 1-3% のうち最低ライン採用)</td></tr>
+            <tr><td>CyTech UI改善寄与率</td><td><span class="num">2%</span>(成長期SaaSの中央値・商談量増対応)</td></tr>
+            <tr><td>Makevi UI改善寄与率</td><td><span class="num">1.5%</span>(改善余地大の中央値)</td></tr>
           </table>
           <div class="formula-row">
-            CyTech (2億 × 1%) <span class="arrow">+</span> Makevi (1.3億 × 1%) <span class="arrow">=</span> <span class="result">330万円/年</span>
+            CyTech (2億 × 2%) <span class="arrow">+</span> Makevi (1.3億 × 1.5%) <span class="arrow">=</span> 400万 + 195万 <span class="arrow">=</span> <span class="result">595万円/年</span>
           </div>
         </div>
       </div>
@@ -1228,44 +1155,40 @@
 
         <div class="total-row">
           <div class="total-label">① 採用関連デザイン貢献</div>
-          <div class="total-value">280<span class="unit">万円</span></div>
+          <div class="total-value">1,377<span class="unit">万円</span></div>
         </div>
         <div class="total-row">
           <div class="total-label">② WP整備による派遣先企業獲得</div>
-          <div class="total-value">1,650<span class="unit">万円</span></div>
+          <div class="total-value">1,555<span class="unit">万円</span></div>
         </div>
         <div class="total-row">
-          <div class="total-label">③ レクチャー資料整備による離職率改善</div>
-          <div class="total-value">540<span class="unit">万円</span></div>
+          <div class="total-label">③ 工数巻き取りによる本業時間解放</div>
+          <div class="total-value">375<span class="unit">万円</span></div>
         </div>
         <div class="total-row">
-          <div class="total-label">④ 工数巻き取りによる本業時間解放</div>
-          <div class="total-value">450<span class="unit">万円</span></div>
-        </div>
-        <div class="total-row">
-          <div class="total-label">⑤ 社内プロダクトUI改善</div>
-          <div class="total-value">330<span class="unit">万円</span></div>
+          <div class="total-label">④ 社内プロダクトUI改善</div>
+          <div class="total-value">595<span class="unit">万円</span></div>
         </div>
 
         <div class="total-row grand">
           <div class="total-label">年間貢献額 合計</div>
-          <div class="total-value">3,250<span class="unit">万円 / 年</span></div>
+          <div class="total-value">3,902<span class="unit">万円 / 年</span></div>
         </div>
 
         <div class="total-row investment">
           <div class="total-label">
             追加投資(年間)
-            <span class="sub">三角さんフル化の差分人件費</span>
+            <span class="sub">三角さんフル化の差分人件費(社保込み実コスト)</span>
           </div>
-          <div class="total-value">180<span class="unit">万円 / 年</span></div>
+          <div class="total-value">164<span class="unit">万円 / 年</span></div>
         </div>
 
         <div class="total-row roi">
           <div class="total-label">
             ROI
-            <span class="sub">保守的試算 — Conservative estimate</span>
+            <span class="sub">業界中央値ベース — Industry median estimate</span>
           </div>
-          <div class="total-value">18.1<span class="unit">倍</span></div>
+          <div class="total-value">23.8<span class="unit">倍</span></div>
         </div>
       </div>
     </div>
@@ -1295,11 +1218,20 @@
           <li>素人デザイン混在状態の解消</li>
         </ul>
       </div>
+      <div class="intangible">
+        <div class="intangible-num">03</div>
+        <h3>レクチャー資料整備<br>による定着率寄与</h3>
+        <ul>
+          <li>WP在庫のうちレクチャー系は多数未整備</li>
+          <li>定着率改善 = 売上維持に寄与(社内報KPI: リタイア率-8%改善)</li>
+          <li>直接の売上換算は困難なため数値化外として整理</li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <footer class="doc-footer">
-    TheNewGate Inc.  &nbsp;·&nbsp;  May 2026
+    TheNewGate Inc.  &nbsp;·&nbsp;  May 2026  &nbsp;·&nbsp;  Rev.2
   </footer>
 
 </div>
